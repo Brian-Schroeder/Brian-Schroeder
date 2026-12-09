@@ -45,19 +45,6 @@ I build with Claude, and with local LLMs running in LocalChat.
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Brian-Schroeder&theme=github-compact&hide_border=true&area=true" width="100%" />
-
-<img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Brian-Schroeder&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true" />
-<img height="170em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Brian-Schroeder&layout=compact&theme=default&hide_border=true" />
-
-</div>
-
----
-
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/brian-g-schroeder](https://www.linkedin.com/in/brian-g-schroeder)
