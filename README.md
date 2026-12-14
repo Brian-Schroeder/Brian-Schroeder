@@ -12,7 +12,7 @@ I build software around AI models that run on your own computer, with a focus on
 
 ## Featured Projects
 
-### [LocalChat](https://github.com/Brian-Schroeder/Local-Chat)
+### LocalChat (Private Repository)
 
 A Windows desktop app for chatting with AI models that run on your own computer. Nothing goes to the cloud: no accounts, no telemetry, and your chats stay local.
 
@@ -27,6 +27,26 @@ A Windows desktop app for chatting with AI models that run on your own computer.
 ### [Speech to Text Chat](https://github.com/Brian-Schroeder/Speech_To_Text_Chat) (In Progress)
 
 Live closed captioning that works like a chat room: speech is turned into text and shown as a running conversation.
+
+### Home Server (Private)
+
+A Proxmox server at home that runs a 10-map ARK: Survival Ascended cluster for friends on PC and PS5, managed from Discord.
+
+```
+Proxmox VE host (12-core Ryzen 9, 128 GB RAM)
+└── Ubuntu Server VM
+    └── Docker
+        ├── Game servers: one container per map, with shared server files
+        ├── Discord bot (Rust): starts, stops, saves, and updates maps
+        └── Settings dashboard (Python): home network only
+```
+
+- **Isolation:** the game servers run inside a virtual machine, separate from the host, and each map has its own container and memory limit
+- **On demand:** maps start from a Discord command, with at most three running at once so they can't use up the server's memory
+- **Automatic updates:** the bot checks for game updates, warns players, saves, updates the cluster, and brings the maps back up
+- **Networking:** the host is on Wi-Fi, which can't be bridged to a virtual machine the usual way, so traffic is routed to it with proxy ARP instead
+
+**Technologies:** Proxmox VE, Linux, Docker, Rust, Python, Bash
 
 ---
 
