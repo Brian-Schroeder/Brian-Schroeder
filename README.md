@@ -24,7 +24,7 @@ A Windows desktop app for chatting with AI models that run on your own computer.
 
 **Technologies:** JavaScript, Electron, Node.js, llama.cpp, WSL2, Docker, Python, PowerShell
 
-### [Speech to Text Chat](https://github.com/Brian-Schroeder/Speech_To_Text_Chat) (In Progress)
+### [Speech to Text Chat](https://github.com/Brian-Schroeder/Speech_To_Text_Chat)
 
 A Windows desktop app that turns live speech into captions that read like a chat room. It listens to your PC's audio or your microphone and shows each line next to the speaker's name, in an always-on-top window.
 
