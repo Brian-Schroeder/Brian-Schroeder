@@ -26,7 +26,14 @@ A Windows desktop app for chatting with AI models that run on your own computer.
 
 ### [Speech to Text Chat](https://github.com/Brian-Schroeder/Speech_To_Text_Chat) (In Progress)
 
-Live closed captioning that works like a chat room: speech is turned into text and shown as a running conversation.
+A Windows desktop app that turns live speech into captions that read like a chat room. It listens to your PC's audio or your microphone and shows each line next to the speaker's name, in an always-on-top window.
+
+- Transcribes on your own computer with Faster-Whisper, on the CPU or an NVIDIA GPU, so audio never goes to the cloud
+- Labels who is speaking: enroll a voice once, and its lines appear under that person's name
+- Rechecks each label a moment later using recent context, and lets you correct any it gets wrong
+- Manages voice profiles (rename, recolor, mute, back up) and exports transcripts to a text file
+
+**Technologies:** Python, PyQt6, Faster-Whisper, librosa, NumPy, SQLite
 
 ### Home Server (Private)
 
