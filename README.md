@@ -2,7 +2,7 @@
 
 # Brian Schroeder
 
-Computer Science Student | Local AI and Agents | Systems and Security
+Computer Science Graduate | Local AI and Agents | Systems and Security
 
 </div>
 
